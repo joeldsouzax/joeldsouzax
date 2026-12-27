@@ -1,6 +1,6 @@
 # Joel D'Souza
 
-**Identity and authorization for AI agents, in Rust.** Founder of [**/dev/random**](https://github.com/devrandom-labs) · CTO at Trive · relocating Oslo → New York
+**Identity and authorization for AI agents, in Rust.** Founder of [**/dev/random**](https://github.com/devrandom-labs) · CTO at Trive
 
 **41 crates on [crates.io](https://crates.io/users/joeldsouzax) · 107k+ downloads** · KERI/CESR, actor runtimes, event sourcing: `no_std`, WASM, post-quantum ready
 
